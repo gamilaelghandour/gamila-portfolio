@@ -3,11 +3,21 @@ import "./Hero.css";
 export default function Hero() {
   return (
     <section className="hero">
-      <h1>GAMILA EL GHANDOUR</h1>
+      <div className="hero-content">
+        <p className="hero-subtitle">
+          Fashion Designer •  Stylist
+        </p>
 
-      <p className="scroll-text">
-        ↓ SCROLL
-      </p>
+        <h1>
+          GAMILA
+          <br />
+          EL GHANDOUR
+        </h1>
+
+        <p className="scroll-text">
+          ↓ SCROLL
+        </p>
+      </div>
     </section>
   );
 }
